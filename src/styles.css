@@ -1,0 +1,22 @@
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+}
+
+/* Чтобы «светлая/тёмная/системная» темы работали одинаково приятно */
+:root[data-mantine-color-scheme='dark'] body {
+  background: #1a1b1e;
+  color: #c1c2c5;
+}
+
+:root[data-mantine-color-scheme='light'] body {
+  background: #f6f7f9;
+  color: #1f2933;
+}
